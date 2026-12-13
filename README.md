@@ -31,3 +31,12 @@ My favorite part of the portfolio is the knot on the opening screen. It looks li
 ## Get in touch
 
 Have a question about Plucks or want to talk about cybersecurity? Message me on [Telegram](https://t.me/schengeno) or find me on [Instagram](https://instagram.com/deanmalloryew).
+## ⚡ Skills
+
+![My Skills](https://skillicons.dev/icons?i=linux,python,java&theme=dark)
+
+| Technology | Category |
+|:-----------|:---------|
+| ![Linux](https://img.shields.io/badge/Linux-151515?style=for-the-badge&logo=linux&logoColor=FCC624) | Operating System |
+| ![Python](https://img.shields.io/badge/Python-151515?style=for-the-badge&logo=python&logoColor=3776AB) | Programming Language |
+| ![Java](https://img.shields.io/badge/Java-151515?style=for-the-badge&logo=openjdk&logoColor=ED8B00) | Programming Language |
