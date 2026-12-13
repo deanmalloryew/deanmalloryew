@@ -24,7 +24,7 @@ My favorite part of the portfolio is the knot on the opening screen. It looks li
 | Plucks | Layers of violet lines follow overlapping waves. | The curves shift with the cursor. |
 | Cybersecurity | A grid of dots forms a rippling surface. | Each dot changes size and color as the wave passes. |
 
-## ⚡ Skills
+## Skills
 
 ![My Skills](https://skillicons.dev/icons?i=linux,python,java&theme=dark)
 
