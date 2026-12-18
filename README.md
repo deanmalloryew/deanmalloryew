@@ -1,4 +1,4 @@
-![Vadim Mazanov](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=1100&color=8581F8&width=560&lines=Vadim+Mazanov;Cybersecurity+Specialist;Founder+of+Plucks)
+![Vadim Mazanov](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=1100&color=8581F8&width=560&lines=Vadim+Mazanov;Cybersecurity+Specialist)
 
 # Hi, I’m Vadim
 
