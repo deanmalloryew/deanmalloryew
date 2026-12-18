@@ -7,15 +7,6 @@ I study in **cybersecurity and I built online platformPlucks**. I also build int
 [![Telegram](https://img.shields.io/badge/Telegram-101321?style=for-the-badge&logo=telegram)](https://t.me/schengeno) [![Instagram](https://img.shields.io/badge/Instagram-101321?style=for-the-badge&logo=instagram)](https://instagram.com/deanmalloryew)
 
 
-## How the animations work
-
-My favorite part of the portfolio is the knot on the opening screen. It looks like a solid object from a distance. As you scroll, the points drift apart and reveal its structure.
-
-| Scene | How it’s drawn | What changes |
-| :--- | :--- | :--- |
-| Particle knot | Points wrap around a trefoil curve in 3D. | The pointer rotates the knot. Scrolling scatters the points. |
-| Plucks | Layers of violet lines follow overlapping waves. | The curves shift with the cursor. |
-| Cybersecurity | A grid of dots forms a rippling surface. | Each dot changes size and color as the wave passes. |
 
 ## Skills
 
