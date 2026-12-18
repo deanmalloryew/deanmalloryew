@@ -6,13 +6,6 @@ I study in **cybersecurity and I built online platformPlucks**. I also build int
 
 [![Telegram](https://img.shields.io/badge/Telegram-101321?style=for-the-badge&logo=telegram)](https://t.me/schengeno) [![Instagram](https://img.shields.io/badge/Instagram-101321?style=for-the-badge&logo=instagram)](https://instagram.com/deanmalloryew)
 
-## What I’m working on
-
-| Plucks | Personal portfolio |
-| :--- | :--- |
-| ![Plucks](https://img.shields.io/badge/PLUCKS-6346AE?style=for-the-badge) | ![Portfolio](https://img.shields.io/badge/PORTFOLIO-165659?style=for-the-badge) |
-| **Founder** · My business project. | **Web development** · An interactive site built with HTML, CSS and JavaScript. |
-| [Ask me about Plucks](https://t.me/schengeno) | [Explore the animation notes](#how-the-animations-work) |
 
 ## How the animations work
 
